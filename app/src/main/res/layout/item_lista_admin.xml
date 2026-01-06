@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/textViewNombreLista"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nombre de la lista"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textViewDescripcionLista"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Descripción de la lista"
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray" />
+
+    <TextView
+        android:id="@+id/textViewUsuarioLista"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Usuario: Nombre (email)"
+        android:textSize="12sp"
+        android:textStyle="italic"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/textViewEstadisticasLista"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tareas: 0/0 (0%)"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:layout_marginTop="2dp" />
+
+</LinearLayout>

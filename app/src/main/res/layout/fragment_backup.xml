@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💾 Backup / Restore"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Sección Backup -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CREAR BACKUP"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnCrearBackup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📁 Crear nuevo backup"
+            android:padding="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnCompartirBackup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📤 Compartir backup"
+            android:padding="16dp"
+            android:enabled="false"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Sección Restore -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="IMPORTAR BACKUP"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnImportarBackup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📥 Importar desde archivo"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Sección Mantenimiento -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MANTENIMIENTO"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnEliminarBackups"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🗑️ Eliminar backups antiguos"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Información -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="INFORMACIÓN"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/textViewInfoBackup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ℹ️ Aquí se mostrará información sobre los backups"
+            android:padding="16dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp" />
+
+        <!-- Notas importantes -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⚠️ NOTAS IMPORTANTES"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="@android:color/holo_red_dark"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Los backups se guardan localmente\n• Exporta regularmente tus datos\n• La importación sobrescribirá datos existentes\n• Mantén copias de seguridad externas"
+            android:padding="12dp"
+            android:background="@android:color/holo_red_light"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            android:lineSpacingExtra="4dp" />
+
+    </LinearLayout>
+</ScrollView>
